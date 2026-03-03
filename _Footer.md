@@ -1,0 +1,1 @@
+[![Ver video](https://img.youtube.com/vi/ald1AXUbHko/0.jpg)](https://youtu.be/ald1AXUbHko)
